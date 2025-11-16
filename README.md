@@ -51,7 +51,7 @@ API дотримується архітектури `Controller` -> `Service` ->
 ### 2. Створення Квитка (`POST /api/v1/tickets`)
 
 Успішне створення квитка для щойно створеного пасажира.
-![Створення квитка](images.post_ticket.png)
+![Створення квитка](images/post_ticket.png)
 
 ### 3. Перевірка JOIN (`GET /api/v1/tickets/:id`)
 
@@ -105,7 +105,8 @@ export const validatorCreateUser = async (
 
   req.body = userDto;
   return next();
-};```
+};
+```
 
 
 
@@ -137,7 +138,8 @@ export class TicketService {
   }
 
   // ...інші методи
-}```
+}
+```
 
 #### 3. Response DTO (Фільтрація відповіді)
 
@@ -164,7 +166,8 @@ export class UserResponseDto {
     this.email = user.email;
     this.phone = user.phone;
   }
-}```
+}
+```
 
 ### Результати тестування (Лабораторна робота №6)
 
