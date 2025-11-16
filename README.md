@@ -45,7 +45,7 @@ API дотримується архітектури `Controller` -> `Service` ->
 ### 1. Створення Пасажира (`POST /api/v1/passengers`)
 
 Успішне створення нового пасажира (відповідь `201 Created`).
-![Створення пасажира](image/post_user.png)
+![Створення пасажира](images/post_user.png)
 
 
 ### 2. Створення Квитка (`POST /api/v1/tickets`)
